@@ -1,0 +1,44 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "sealog"
+version = "0.1.0"
+description = "Sealed, immutable audit trail for AI systems. Log every model call, hash inputs, chain events, prove what your AI did."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Shubham Katta", email = "shubhamkatta7@gmail.com" },
+]
+keywords = ["ai", "audit", "logging", "llm", "governance", "observability", "compliance"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Software Development :: Libraries",
+    "Topic :: System :: Logging",
+]
+dependencies = [
+    "pydantic>=2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-cov>=4.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/shubhamkatta/sealog"
+Repository = "https://github.com/shubhamkatta/sealog"
+Issues = "https://github.com/shubhamkatta/sealog/issues"
+Blog = "https://shubhamkatta.com/writing/the-ai-audit-trail-what-to-log-and-why"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
