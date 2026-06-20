@@ -1,6 +1,8 @@
-<h1 align="center">sealog</h1>
-
-<p align="center"><strong>Sealed, immutable audit trail for AI systems.</strong></p>
+<p align="center">
+  <picture>
+    <img alt="sealog — sealed, immutable audit trail for AI systems" src="docs/assets/banner.svg" width="720">
+  </picture>
+</p>
 
 <p align="center">
   <a href="https://github.com/shubhamkatta/sealog/blob/main/LICENSE"><img alt="License" src="https://img.shields.io/github/license/shubhamkatta/sealog.svg"></a>
