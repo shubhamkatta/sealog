@@ -1,5 +1,7 @@
 <p align="center">
   <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="docs/assets/banner.svg">
     <img alt="sealog — sealed, immutable audit trail for AI systems" src="docs/assets/banner.svg" width="720">
   </picture>
 </p>
